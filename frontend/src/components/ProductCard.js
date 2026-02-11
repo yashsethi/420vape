@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { Star, ShoppingCart } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { useCart } from '../context/CartContext'
@@ -9,12 +9,14 @@ import { useAuth } from '../context/AuthContext'
 export const ProductCard = ({ product }) => {
   const { addToCart } = useCart()
   const { user } = useAuth()
+  const navigate = useNavigate()
   const BACKEND_URL = process.env.REACT_APP_BACKEND_URL
 
   const handleAddToCart = async (e) => {
     e.preventDefault()
     if (!user) {
       toast.error('Please login to add items to cart')
+      setTimeout(() => navigate('/login'), 1000)
       return
     }
     try {
