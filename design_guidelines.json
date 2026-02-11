@@ -1,0 +1,183 @@
+{
+  "identity": {
+    "name": "420 Vape",
+    "tagline": "Vaping at the Speed of Light",
+    "tone": "Futuristic, Professional, High-Tech, Trustworthy",
+    "aesthetic": "Cyber-Retail, Space-Themed, Dark Mode, Neon Glow"
+  },
+  "typography": {
+    "primary_font": "Orbitron",
+    "secondary_font": "Rajdhani",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "Orbitron, uppercase, tracking-widest, neon-glow effect",
+      "body": "Rajdhani, high legibility, slightly increased tracking",
+      "ui_elements": "Rajdhani, uppercase, bold for buttons and labels"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#000000",
+        "secondary": "#050505",
+        "tertiary": "#0A0A0A"
+      },
+      "primary": {
+        "default": "#39FF14",
+        "hover": "#32D911",
+        "glow": "rgba(57, 255, 20, 0.6)"
+      },
+      "accent": {
+        "cyan": "#00FFFF",
+        "purple": "#BD00FF"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B"
+      },
+      "border": {
+        "default": "#27272A",
+        "active": "#39FF14"
+      },
+      "status": {
+        "success": "#39FF14",
+        "error": "#FF0033",
+        "warning": "#FFD700"
+      }
+    },
+    "gradients": {
+      "hero": "linear-gradient(to bottom, rgba(0,0,0,0) 0%, #000000 100%)",
+      "card": "linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)",
+      "glow_text": "drop-shadow(0 0 10px rgba(57, 255, 20, 0.8))"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "default": "bg-black/40 backdrop-blur-xl border border-white/10",
+      "heavy": "bg-black/80 backdrop-blur-2xl border border-white/5"
+    },
+    "shadows": {
+      "neon": "0 0 20px rgba(57, 255, 20, 0.3), 0 0 40px rgba(57, 255, 20, 0.1)",
+      "card": "0 10px 30px -10px rgba(0,0,0,0.5)"
+    },
+    "borders": {
+      "default": "1px solid #27272A",
+      "active": "1px solid #39FF14"
+    },
+    "particles": {
+      "library": "tsparticles",
+      "config": "Starfield effect with slow movement, white/green particles"
+    }
+  },
+  "layout": {
+    "grid_system": "Tailwind Grid, 12 columns",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section": "py-24",
+      "element": "gap-8"
+    },
+    "z_index": {
+      "modal": 50,
+      "header": 40,
+      "dropdown": 30,
+      "content": 10,
+      "background": 0
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#39FF14] text-black font-bold uppercase tracking-wider hover:bg-[#32D911] hover:shadow-[0_0_20px_rgba(57,255,20,0.4)] transition-all duration-300 rounded-none skew-x-[-10deg]",
+      "secondary": "bg-transparent border border-[#39FF14] text-[#39FF14] font-bold uppercase tracking-wider hover:bg-[#39FF14]/10 transition-all duration-300 rounded-none skew-x-[-10deg]",
+      "ghost": "text-white hover:text-[#39FF14] transition-colors uppercase tracking-wide"
+    },
+    "cards": {
+      "product": "group relative bg-zinc-900/50 border border-zinc-800 hover:border-[#39FF14] transition-all duration-300 overflow-hidden",
+      "category": "relative h-64 overflow-hidden group border border-zinc-800 hover:border-[#39FF14] transition-all"
+    },
+    "inputs": {
+      "default": "bg-zinc-900/50 border-zinc-800 text-white focus:border-[#39FF14] focus:ring-1 focus:ring-[#39FF14] placeholder:text-zinc-600"
+    },
+    "modals": {
+      "age_verification": "fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-xl"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1672980818038-8636473c61eb",
+      "hero_product": "https://images.unsplash.com/photo-1625959326241-10fea5fa9369",
+      "lifestyle_age_gate": "https://images.unsplash.com/photo-1711662171213-4141abec218f",
+      "smoke_overlay": "https://images.unsplash.com/photo-1613750255797-7d4f877615df",
+      "category_disposable": "https://images.unsplash.com/photo-1512255631150-62ae26eb1966",
+      "category_eliquid": "https://images.unsplash.com/photo-1613750255797-7d4f877615df",
+      "category_accessories": "https://images.unsplash.com/photo-1625959326359-29a1700ad55e"
+    },
+    "icons": "lucide-react"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "animations": {
+      "fade_in": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5 }
+      },
+      "hover_glow": {
+        "whileHover": { "boxShadow": "0 0 20px rgba(57, 255, 20, 0.4)" }
+      },
+      "stagger": {
+        "container": {
+          "hidden": { "opacity": 0 },
+          "show": {
+            "opacity": 1,
+            "transition": { "staggerChildren": 0.1 }
+          }
+        },
+        "item": {
+          "hidden": { "opacity": 0, "y": 20 },
+          "show": { "opacity": 1, "y": 0 }
+        }
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text meets APCA standards. Use light grey (#E4E4E7) on black for body text, not dark grey.",
+    "focus_states": "Visible neon green ring offset-2 on all interactive elements.",
+    "reduced_motion": "Respect prefers-reduced-motion media query."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: npm install framer-motion tsparticles @tsparticles/react @tsparticles/slim lucide-react clsx tailwind-merge",
+    "2. FONTS: Add 'Orbitron' and 'Rajdhani' from Google Fonts to index.css or index.html immediately.",
+    "3. THEME: Force DARK MODE. Do not implement a light mode toggle. The brand is space/night.",
+    "4. AGE GATE: Implement the Age Verification Modal as the very first interaction. It must block access until 'Yes, I am 18+' is clicked.",
+    "5. PARTICLES: Implement the 'tsparticles' background on the Hero section and potentially the Footer.",
+    "6. SHADCN: Use Shadcn UI components for complex interactions (Dropdowns, Dialogs, Forms) but style them to match the 'Cyber-Retail' aesthetic (remove rounded corners, add neon borders).",
+    "7. IMAGES: Use the provided Unsplash URLs. Do not use placeholders.",
+    "8. DATA-TESTID: Add data-testid attributes to all interactive elements (buttons, inputs, links)."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts"
+  ]
+}
