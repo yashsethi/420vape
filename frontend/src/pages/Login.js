@@ -15,9 +15,13 @@ export default function Login() {
     e.preventDefault()
     setLoading(true)
     try {
-      await login({ email, password })
+      const result = await login({ email, password })
       toast.success('Logged in successfully')
-      navigate('/')
+      if (result.user.role === 'admin') {
+        navigate('/admin')
+      } else {
+        navigate('/')
+      }
     } catch (error) {
       toast.error(error.response?.data?.detail || 'Login failed')
     } finally {
