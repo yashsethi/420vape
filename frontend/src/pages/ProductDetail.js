@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useParams, useNavigate } from 'react-router-dom'
 import { products as productsApi, reviews as reviewsApi } from '../lib/api'
 import { ShoppingCart, Star } from 'lucide-react'
 import { useCart } from '../context/CartContext'
@@ -8,6 +8,7 @@ import { toast } from 'sonner'
 
 export default function ProductDetail() {
   const { id } = useParams()
+  const navigate = useNavigate()
   const [product, setProduct] = useState(null)
   const [reviews, setReviews] = useState([])
   const { addToCart } = useCart()
@@ -40,6 +41,7 @@ export default function ProductDetail() {
   const handleAddToCart = async () => {
     if (!user) {
       toast.error('Please login to add items to cart')
+      setTimeout(() => navigate('/login'), 1000)
       return
     }
     try {
